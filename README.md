@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Yogen%20Vinod%20Dhurve&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=M.Tech%20Data%20Science%20%40%20COEP%20%7C%20Agentic%20AI%2C%20LLMs%20%26%20Machine%20Learning&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Yogen%20Vinod%20Dhurve&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=M.Tech%20Data%20Science%20%40%20COEP%20%7C%20Agentic%20AI%2C%20LLMs%20and%20Machine%20Learning&descAlignY=58&descSize=16" width="100%" />
 </div>
 <div align="center">
   <a href="https://git.io/typing-svg">
