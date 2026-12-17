@@ -17,6 +17,9 @@
   <a href="https://github.com/yogendhurve" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://yogendhurve.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
 
 ### 👨‍💻 About Me
