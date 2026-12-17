@@ -1,6 +1,11 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Yogen%20Vinod%20Dhurve&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=M.Tech%20Data%20Science%20%40%20COEP%20%7C%20Agentic%20AI%2C%20LLMs%20%26%20Machine%20Learning&descAlignY=58&descSize=16" width="100%" />
 </div>
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=M.Tech+Data+Science+%40+COEP;Agentic+AI+%26+LangGraph+Developer;Machine+Learning+%26+LLM+Engineer;Building+End-to-End+AI+Pipelines" alt="Typing SVG" />
+  </a>
+</div>
 
 <p align="center">
   <a href="mailto:yogendhurve2002@gmail.com">
